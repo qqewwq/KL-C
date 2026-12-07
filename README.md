@@ -40,3 +40,7 @@ python3 analysis/compare_both.py
 ```
 
 Windows: `py -3` zamiast `python3`. Wymaga `pyxdf` (`overlay/requirements.txt`).
+
+## KL-D – reguły adaptacji
+
+Folder [`KL-D/`](KL-D/): rozdział 8 Build Booka ([`KL-D/BUILD_BOOK.md`](KL-D/BUILD_BOOK.md)), co oddajemy ([`KL-D/KL-D_ODDANIE.md`](KL-D/KL-D_ODDANIE.md)), eksperyment `KL-D/experiment/P3_KLD.psyexp` z modułem `adaptation.py`, tabela reguł, test „mix” i wyłącznika, przegląd krzyżowy. Tag: `KL-D`.

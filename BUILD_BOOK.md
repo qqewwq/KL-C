@@ -726,6 +726,10 @@ Pełna sekcja analityczna: `docs/KL-C_ANALIZA.md`. Najważniejsze wnioski:
 
 **Sprawdzenie rozdziału 7:** `python3 tests/test_klc.py` → `OK`; komendy z kroku 7.9 odtwarzają `reports/tabela_klc.csv` z wartościami jak w tabeli; w XDF clean są znaczniki `calib:start`, `calib:end` i 9 × `state:*`.
 
+## 8. Reguły adaptacji (KL-D)
+
+Rozdział 8 wraz z plikami KL-D (moduł `adaptation.py`, stan, znaczniki, test „mix”, wyłącznik, przegląd krzyżowy) znajduje się w folderze [`KL-D/`](KL-D/) – [`KL-D/BUILD_BOOK.md`](KL-D/BUILD_BOOK.md). Tag: `KL-D`.
+
 ## 14. Odstępstwa i pytania do LBK
 
 Zasada: niespójności zgłaszamy w forum „Pytania do projektu”, decyzję prowadzącego wpisujemy tutaj z datą.
