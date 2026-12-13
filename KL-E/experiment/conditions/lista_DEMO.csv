@@ -1,0 +1,9 @@
+proba,stim_id,wariant,image,kategoria,tonacja,cykl,pauza_po
+1,A,barwny,stimuli/P3_A_pejzaz_ciepla.png,pejzaz,ciepla,1,0
+2,B,barwny,stimuli/P3_B_pejzaz_zimna.png,pejzaz,zimna,1,0
+3,C,barwny,stimuli/P3_C_twarz_ciepla.png,twarz,ciepla,1,0
+4,D,barwny,stimuli/P3_D_twarz_zimna.png,twarz,zimna,1,1
+5,B_achro,achromatyczny,stimuli/P3_B_pejzaz_zimna_achro.png,pejzaz,zimna,2,0
+6,C_achro,achromatyczny,stimuli/P3_C_twarz_ciepla_achro.png,twarz,ciepla,2,0
+7,D_achro,achromatyczny,stimuli/P3_D_twarz_zimna_achro.png,twarz,zimna,2,0
+8,A_achro,achromatyczny,stimuli/P3_A_pejzaz_ciepla_achro.png,pejzaz,ciepla,2,0

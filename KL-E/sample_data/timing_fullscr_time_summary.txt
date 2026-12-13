@@ -1,0 +1,7 @@
+KL-E timing test | tryb=time | fullscr=1 | odswiezanie 140.805 Hz (okres 7.102 ms) | obraz 563 kl., szary 141 kl. | prob 60
+Ekspozycja [ms]: n=60 srednia=4000.246 SD=2.793 min=3994.639 maks=4010.233
+  w granicach 4000 +/- 1 klatka: 58/60
+Odstepy klatek [ms]: n=42956 srednia=7.064 SD=2.374 min=2.405 maks=124.784
+  zgubione klatki (> 1,5 okresu): 260/42956 (0.61 %)
+Opoznienie znacznika stim:onset wzgledem flip [ms]: n=60 srednia=0.094 SD=0.070 min=0.059 maks=0.492
+Opoznienie wszystkich znacznikow na flip (onset+offset) [ms]: n=120 srednia=0.121 SD=0.076 min=0.058 maks=0.492

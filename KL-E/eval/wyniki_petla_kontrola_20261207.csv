@@ -1,0 +1,3 @@
+config,seed,okno_s,hist_s,lat_ms,jit_ms,prob,R1,R3,R4,R1_zbedne,fazy_stresu,pominiete_fazy,stan_wysoki_przed_stresem,R1_w_skupieniu,wejscia_arousal,opozn_wykrycia_s,opozn_adaptacji_s,czas_przerw_s
+C0_okno2_hist0,20261123,2.0,0.0,0,0,39,14,1,1,8,3,0,3,5,5,0.0,19.56,233.4
+T50_W5H3,20261123,5.0,3.0,0,0,44,10,1,1,4,3,0,3,3,3,0.0,4.91,187.6

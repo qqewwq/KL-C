@@ -1,0 +1,22 @@
+﻿
+[OK ] 1. Nazwa pliku wg LBK P3_QBS01_<kod>_<sesja>_<RRRR-MM-DD_GGMM> – P3_QBS01_TEST-02_002_2026-12-07_2113.csv
+[OK ] 2. Kod uczestnika to pseudonim (brak imienia/nazwiska) – TEST-02
+[OK ] 3. Okno startowe: grupa, lista, adaptacja zapisane w danych – grupa=STEM, lista=L1, adaptacja=tak
+[OK ] 4. Trening: 2 próby na obrazach neutralnych (T1, T2) – ['T1', 'T2']
+[OK ] 5. Blok główny: liczba prób = liczba wierszy listy – 32 / 32
+[OK ] 6. Kolejność bodźców zgodna z listą – pierwsze rozbieżne: brak
+[OK ] 7. Ekspozycja 4000 ms ± 1 klatka (7.0 ms) we wszystkich próbach – min 3994.2, maks 4001.9 ms; poza tolerancją: 0 
+()
+[OK ] 8. SAM: 3 oceny 1–9 w każdej próbie – braki: 0
+[OK ] 9. Przerwa po próbie z pauza_po = 1 (L1–L4: po 16.) – po próbie [16], czas [5.05] s
+[OK ] 10. Znaczniki LSL kompletne – {'exp:start': 1, 'block:start': 2, 'block:end': 2, 'trial:start': 34, 'stim:onset':
+ 34, 'stim:offset': 34, 'resp': 102, 'quality': 34, 'exp:end': 1}
+[OK ] 11. Pliki wyjściowe obecne (CSV, znaczniki, fliplog, klatki, hdf5) – {'_markers.csv': True, '_fliplog.csv': True,
+ '_frames.csv': True, '.hdf5': True}
+[OK ] 12. Kolumny słownika danych (rozdz. 10) obecne – brak: []
+[OK ] 13. Opóźnienie znacznika stim:onset < 2 ms – średnia 0.259, maks 0.474 ms
+[BLAD] 14. Zgubione klatki < 1 % (cały przebieg) – 23560/71074 (33.15 %), odświeżanie 142.8 Hz
+
+Wynik: 13/14 punktów OK
+
+

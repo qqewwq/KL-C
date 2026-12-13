@@ -44,3 +44,7 @@ Windows: `py -3` zamiast `python3`. Wymaga `pyxdf` (`overlay/requirements.txt`).
 ## KL-D – reguły adaptacji
 
 Folder [`KL-D/`](KL-D/): rozdział 8 Build Booka ([`KL-D/BUILD_BOOK.md`](KL-D/BUILD_BOOK.md)), co oddajemy ([`KL-D/KL-D_ODDANIE.md`](KL-D/KL-D_ODDANIE.md)), eksperyment `KL-D/experiment/P3_KLD.psyexp` z modułem `adaptation.py`, tabela reguł, test „mix” i wyłącznika, przegląd krzyżowy. Tag: `KL-D`.
+
+## KL-E – testy i ewaluacja pętli adaptacyjnej
+
+Folder [`KL-E/`](KL-E/): rozdziały 9 i 16 Build Booka ([`KL-E/BUILD_BOOK.md`](KL-E/BUILD_BOOK.md)), co oddajemy ([`KL-E/KL-E_ODDANIE.md`](KL-E/KL-E_ODDANIE.md)), eksperyment `KL-E/experiment/P3_QBS01.psyexp`, pomiary czasowe, porównanie konfiguracji pętli, próba na sucho, protokół testu odtworzenia i nagranie P4. Repozytorium: https://github.com/qqewwq/KL-C · Tag: `KL-E`.

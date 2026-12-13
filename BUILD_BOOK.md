@@ -730,6 +730,10 @@ Pełna sekcja analityczna: `docs/KL-C_ANALIZA.md`. Najważniejsze wnioski:
 
 Rozdział 8 wraz z plikami KL-D (moduł `adaptation.py`, stan, znaczniki, test „mix”, wyłącznik, przegląd krzyżowy) znajduje się w folderze [`KL-D/`](KL-D/) – [`KL-D/BUILD_BOOK.md`](KL-D/BUILD_BOOK.md). Tag: `KL-D`.
 
+## 9. Testy i ewaluacja pętli adaptacyjnej (KL-E)
+
+Rozdziały 9 (testy: przewidywane opóźnienia, dokładność czasowa, opóźnienie znaczników, porównanie konfiguracji pętli, próba na sucho, ograniczenia, wybrana konfiguracja) i 16 (protokół testu odtworzenia) wraz z plikami KL-E znajdują się w folderze [`KL-E/`](KL-E/) – [`KL-E/BUILD_BOOK.md`](KL-E/BUILD_BOOK.md). Repozytorium: https://github.com/qqewwq/KL-C · Tag: `KL-E`.
+
 ## 14. Odstępstwa i pytania do LBK
 
 Zasada: niespójności zgłaszamy w forum „Pytania do projektu”, decyzję prowadzącego wpisujemy tutaj z datą.
